@@ -13,6 +13,10 @@
 
 在 Jarvis 文件夹目录下 为每个音频创建对应文件夹。
 
+如图示：
+
+https://github.com/Khong-Bi/Crypto/releases/tag/Jarvis
+
 步骤三
 
 将下载的音频 对号入座 放入对应名称的文件夹中
