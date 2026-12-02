@@ -1,3 +1,18 @@
+这是一个iPhone快捷指令仓库，分享一些实用的自动化快捷指令
+
+为了方便和效率，制作了本地文件版和网络直链版
+
+本地本文件版需要把音频文件下载到iPhone，
+让快捷指令直接从本地文件读取音频并播放，
+步骤稍微繁琐，但甚是高效。
+
+网络直链版不需要下载文件，一键傻瓜式操作
+由于是读取Github直链，可能需要VPN才能访问
+视网络情况而定。
+
+
+
+
 步骤一 
 
 下载仓库目录Audio的音频文件
@@ -27,42 +42,94 @@ https://github.com/Khong-Bi/Crypto/releases/tag/Jarvis
 
 充电器已连接
 
+本地文件版
 
-https://www.icloud.com/shortcuts/70cae49dc7464cc89459f1b55c533308
+
+https://www.icloud.com/shortcuts/950fe5d9bb2142babb98fe451b21e59a
+
+
+网络直链版
+
+
+https://www.icloud.com/shortcuts/e87ab78c71ad49a9a41ace1a67d8faf6
 
 
 充电器已断开
 
 
-https://www.icloud.com/shortcuts/7addeaaffad34728a5655d5285e5c01a
+本地文件版
+
+
+https://www.icloud.com/shortcuts/d99e272b8a574333be9c45d7798c7f34
+
+
+网络直链版
+
+
+https://www.icloud.com/shortcuts/503818f70c954c6fbfbf580d4b5ea1b7
 
 
 蓝牙连接
 
 
-https://www.icloud.com/shortcuts/7fc84077febd4071a98ab76ee1c63729
+本地文件版
+
+
+https://www.icloud.com/shortcuts/ace4c9b70d934c5b85ef65a69f1a65cb
+
+
+网络直链版
+
+
+https://www.icloud.com/shortcuts/fc030cbc14324905902598f8de41c60f
 
 
 蓝牙断开
 
 
-https://www.icloud.com/shortcuts/c64027df2c7a474bb3e745b56fae531f
+https://www.icloud.com/shortcuts/203733e1b8f14e49a91afb198bd7c837
 
 
 Carplay连接
 
 
-https://www.icloud.com/shortcuts/dc149d549b8441e0846f1da4f48b381a
+本地文件版
+
+
+https://www.icloud.com/shortcuts/4657661ceeee49f78ec7a90732a80863
+
+
+网络直链版
+
+
+https://www.icloud.com/shortcuts/3513831ad9f34c7a9a86b4f3b8dc2be9
 
 
 CarPlay离线
 
 
-https://www.icloud.com/shortcuts/a433a1d9f6c9463fae8405948fc0e60e
+本地文件版
+
+
+https://www.icloud.com/shortcuts/c939a22e2a164dd791188c2926a978de
+
+
+网络直链版
+
+
+https://www.icloud.com/shortcuts/462294a6a50b45268a9b06be7dde8f70
 
 
 低电量提示
 
+
+网络直链版
+
+
+https://www.icloud.com/shortcuts/b9fb3eec53ff424db04bda34a74cee08
+
+
+本地文件版
 
 https://www.icloud.com/shortcuts/eadc0d7badb94885856284c8cfa4a44d
 
@@ -94,7 +161,7 @@ https://www.icloud.com/shortcuts/f41dbdc0a6774c5a84f6a2d117f4e447
 起床闹钟播报
 
 
-https://www.icloud.com/shortcuts/6dd73a182a724553be75a80646ab37c6
+https://www.icloud.com/shortcuts/c34742a406ba4841a0b8b08139351540
 
 
 下班闹钟播报
@@ -138,10 +205,13 @@ https://www.icloud.com/shortcuts/164e205d340545809a61a439884c600a
 
 加密货币行情播报（CF中转）
 
-三合一
+ETH、BTC、SOL 三合一
 
 https://www.icloud.com/shortcuts/d236b356461945d58f4fef9e564b384f
 
+由于起床闹钟添加了这条快捷指令，所以没有加入语音播报
+
+若想单独设置，加入 朗读声音 即可
 
 
 PS：我在 Fish Audio 生成了 Jarvis 语音模型
