@@ -138,34 +138,13 @@ https://www.icloud.com/shortcuts/164e205d340545809a61a439884c600a
 
 加密货币行情播报（CF中转）
 
+三合一
 
-ETH现价播报
-
-
-https://www.icloud.com/shortcuts/e928466d6e234da5b70073f580288838
-
-
-BTC现价播报
-
-
-https://www.icloud.com/shortcuts/4f968b6753d7470fb62b78435fddf69f
-
-
-SOL现价播报
-
-
-https://www.icloud.com/shortcuts/6faf0fbc65284adb9b06136c0d528ade
+https://www.icloud.com/shortcuts/d236b356461945d58f4fef9e564b384f
 
 
 
-PS：在 上班闹钟 快捷指令中，
-
-我插入的加密货币行情播报是 CF中转连接
-
-如有需要，个人自行 改成  CoinBase 接口连接
-
-
-另外，我在 Fish Audio 生成了 Jarvis 语音模型
+PS：我在 Fish Audio 生成了 Jarvis 语音模型
 
 可以直接使用我的模型 文本转语音 
 
