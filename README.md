@@ -106,6 +106,14 @@ https://www.icloud.com/shortcuts/fc030cbc14324905902598f8de41c60f
 
 蓝牙断开
 
+本地文件版
+
+
+https://www.icloud.com/shortcuts/80f1616f12634473b95e19518b1f3ab5
+
+
+网络直链版
+
 
 https://www.icloud.com/shortcuts/203733e1b8f14e49a91afb198bd7c837
 
