@@ -21,8 +21,14 @@
 
 https://github.com/Khong-Bi/Crypto/tree/main/Audio
 
+一键下载Release压缩包
 
-Raw下载直链
+
+https://release-assets.githubusercontent.com/github-production-release-asset/1479406799/d846d794-8098-46f0-aa7b-0a0245f48496?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-02T10%3A37%3A58Z&rscd=attachment%3B+filename%3DIron.Man.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-02T09%3A37%3A35Z&ske=2026-12-02T10%3A37%3A58Z&sks=b&skv=2018-11-09&sig=G931efWEESwODKZYxJ%2Bq%2BbuTQJHk2O4b85bejyHMB3o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjIwNDU1NSwibmJmIjoxNzk2MjA0MjU1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ko5q4dTeJ03_2IYef4VK5dIzFcQRhFG1cHFyVOKsxUk&response-content-disposition=attachment%3B%20filename%3DIron.Man.zip&response-content-type=application%2Foctet-stream
+
+或者
+
+通过 Raw 直链 逐一单个下载
 
 https://raw.githubusercontent.com/Khong-Bi/Crypto/main/Audio/Call.mp3
 https://raw.githubusercontent.com/Khong-Bi/Crypto/main/Audio/CarPlay-Connected.mp3
