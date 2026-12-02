@@ -70,6 +70,11 @@ https://github.com/Khong-Bi/Crypto/releases/tag/Jarvis
 
 获取贾维斯音效快捷指令
 
+如果你下载了Release压缩包并解压到了iPhone根目录
+
+请选择本地文件版
+
+
 充电器已连接
 
 本地文件版
