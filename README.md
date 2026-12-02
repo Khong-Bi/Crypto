@@ -19,6 +19,22 @@
 
 https://github.com/Khong-Bi/Crypto/tree/main/Audio
 
+
+Raw下载直链
+
+https://raw.githubusercontent.com/Khong-Bi/Crypto/main/Audio/Call.mp3
+https://raw.githubusercontent.com/Khong-Bi/Crypto/main/Audio/CarPlay-Connected.mp3
+https://raw.githubusercontent.com/Khong-Bi/Crypto/main/Audio/Clock.mp3
+https://raw.githubusercontent.com/Khong-Bi/Crypto/main/Audio/Connect.mp3
+https://raw.githubusercontent.com/Khong-Bi/Crypto/main/Audio/Email.mp3
+https://raw.githubusercontent.com/Khong-Bi/Crypto/main/Audio/Lost.mp3
+https://raw.githubusercontent.com/Khong-Bi/Crypto/main/Audio/LowBattery%20Sir.aac
+https://raw.githubusercontent.com/Khong-Bi/Crypto/main/Audio/Message%20Sir.mp3
+https://raw.githubusercontent.com/Khong-Bi/Crypto/main/Audio/Message.mp3
+https://raw.githubusercontent.com/Khong-Bi/Crypto/main/Audio/SeeYou%20Sir.wav
+https://raw.githubusercontent.com/Khong-Bi/Crypto/main/Audio/WelCome%20Home%20Sir.mp3
+
+
 步骤二
 
 
