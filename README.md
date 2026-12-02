@@ -94,7 +94,7 @@ https://www.icloud.com/shortcuts/f41dbdc0a6774c5a84f6a2d117f4e447
 起床闹钟播报
 
 
-https://www.icloud.com/shortcuts/17327bd4b6204d10a5fd3bc9dcf09731
+https://www.icloud.com/shortcuts/6dd73a182a724553be75a80646ab37c6
 
 
 下班闹钟播报
