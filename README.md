@@ -216,6 +216,12 @@ https://www.icloud.com/shortcuts/cd12be3a56554ee0b0c36b4aebf21f85
 加密货币行情播报（CoinBase Api Key）
 
 
+水印相机
+
+
+https://www.icloud.com/shortcuts/0c6ac25d159446fc94abe3fd29171717
+
+
 ETH现价播报
 
 
