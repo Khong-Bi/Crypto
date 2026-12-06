@@ -75,6 +75,15 @@ https://github.com/Khong-Bi/Crypto/releases/tag/Jarvis
 请选择本地文件版
 
 
+快递提醒
+
+
+本地文件版
+
+
+https://www.icloud.com/shortcuts/ed8352614ed44f4b82c9ea03a24a45d6
+
+
 充电器已连接
 
 本地文件版
