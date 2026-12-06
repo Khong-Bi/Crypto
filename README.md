@@ -78,6 +78,12 @@ https://github.com/Khong-Bi/Crypto/releases/tag/Jarvis
 快递提醒
 
 
+网络直链版
+
+
+https://www.icloud.com/shortcuts/85e88a862b1b423b811ff25082882e72
+
+
 本地文件版
 
 
